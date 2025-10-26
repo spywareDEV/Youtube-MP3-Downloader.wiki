@@ -35,4 +35,4 @@ Télécharge simplement le fichier `.exe`, pas les archives source.
 
 ### Commande
 ```bash
-g++ -std=c++17 -O2 -o youtube_downloader.exe src\main.cpp
+g++ -std=c++17 -O2 -o downloader.exe src\main.cpp
